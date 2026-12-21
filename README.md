@@ -4,7 +4,7 @@
   <img src="./assets/hero.svg" width="100%" alt="dgs11032 — Medical Imaging AI and Deep Learning" />
 </p>
 
-<h1 align="center">Hi, I'm dgs11032 👋</h1>
+<h1 align="center">Hi, I'm Yerim Kim 👋</h1>
 <p align="center"><strong>Medical Imaging AI · Deep Learning · Healthcare Cloud</strong></p>
 <p align="center">의료영상 AI 연구와 딥러닝 실험을 기록합니다. · I document deep-learning experiments for medical imaging.</p>
 
