@@ -1,0 +1,36 @@
+<svg width="720" height="300" viewBox="0 0 720 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Chest X-ray classification</title>
+  <desc id="desc">A dark medical imaging research card with an abstract scan, model nodes, and the label CXR classification.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="720" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#131A3B"/>
+      <stop offset="1" stop-color="#0C2A35"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="103" y1="49" x2="304" y2="267" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A992FF"/>
+      <stop offset="1" stop-color="#53E3D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="300" rx="24" fill="url(#bg)"/>
+  <rect x="32" y="30" width="246" height="240" rx="18" fill="#071323" stroke="#8D8BC5" stroke-opacity="0.55"/>
+  <path d="M75 86H235M75 112H235M75 138H235M75 164H235M75 190H235M75 216H235" stroke="#AAB6E6" stroke-opacity="0.14"/>
+  <path d="M153 60C107 76 84 122 94 169C103 214 129 239 153 243C177 239 203 214 212 169C222 122 199 76 153 60Z" fill="url(#scan)" fill-opacity="0.24" stroke="url(#scan)" stroke-width="3"/>
+  <path d="M151 86V218M116 111C139 126 139 180 116 201M187 111C164 126 164 180 187 201" stroke="#D5D8FF" stroke-opacity="0.56" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="150" cy="153" r="28" stroke="#6DE7D8" stroke-opacity="0.75" stroke-width="2" stroke-dasharray="5 6"/>
+  <g stroke="#8C79FD" stroke-width="2" stroke-opacity="0.7">
+    <path d="M301 99H386L436 70"/>
+    <path d="M301 151H416L476 150"/>
+    <path d="M301 203H386L436 230"/>
+  </g>
+  <g fill="#61E3D4">
+    <circle cx="436" cy="70" r="8"/>
+    <circle cx="476" cy="150" r="8"/>
+    <circle cx="436" cy="230" r="8"/>
+  </g>
+  <g fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif">
+    <text x="514" y="98" font-size="15" font-weight="700" letter-spacing="3" fill="#71E7D8">MEDICAL AI</text>
+    <text x="510" y="147" font-size="31" font-weight="700">CXR</text>
+    <text x="510" y="185" font-size="31" font-weight="700">CLASSIFICATION</text>
+    <text x="512" y="222" font-size="16" fill="#C7CDEB">3-class research study</text>
+  </g>
+</svg>

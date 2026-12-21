@@ -1,0 +1,48 @@
+<svg width="1280" height="400" viewBox="0 0 1280 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">dgs11032 medical imaging AI portfolio</title>
+  <desc id="desc">A dark indigo banner with a glowing medical imaging grid and the text dgs11032, medical imaging AI, deep learning, and healthcare cloud.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090D1B"/>
+      <stop offset="0.52" stop-color="#15183B"/>
+      <stop offset="1" stop-color="#071B25"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(946 129) rotate(130) scale(425 377)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9E75FF" stop-opacity="0.48"/>
+      <stop offset="0.56" stop-color="#32D6C6" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#32D6C6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="766" y1="86" x2="1197" y2="318" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B69CFF"/>
+      <stop offset="1" stop-color="#54E5D5"/>
+    </linearGradient>
+    <filter id="blur" x="656" y="-18" width="648" height="491" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="400" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="28" fill="url(#glow)"/>
+  <g opacity="0.14">
+    <path d="M0 58H1280M0 114H1280M0 170H1280M0 226H1280M0 282H1280M0 338H1280" stroke="#D5D6FF"/>
+    <path d="M70 0V400M150 0V400M230 0V400M310 0V400M390 0V400M470 0V400M550 0V400M630 0V400M710 0V400M790 0V400M870 0V400M950 0V400M1030 0V400M1110 0V400M1190 0V400" stroke="#D5D6FF"/>
+  </g>
+  <circle cx="964" cy="180" r="196" fill="#9E75FF" fill-opacity="0.18" filter="url(#blur)"/>
+  <g opacity="0.95">
+    <rect x="793" y="63" width="352" height="274" rx="24" fill="#0A1025" fill-opacity="0.74" stroke="#C6BAFF" stroke-opacity="0.46"/>
+    <rect x="818" y="89" width="154" height="14" rx="7" fill="#BDA9FF" fill-opacity="0.72"/>
+    <rect x="818" y="116" width="102" height="8" rx="4" fill="#60E2D2" fill-opacity="0.72"/>
+    <path d="M838 274C866 244 886 209 911 197C934 186 959 203 976 188C996 171 1009 133 1040 139C1064 144 1071 188 1092 191C1107 193 1125 176 1133 164" stroke="url(#line)" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="911" cy="197" r="9" fill="#A98CFF"/>
+    <circle cx="976" cy="188" r="9" fill="#62E7D7"/>
+    <circle cx="1040" cy="139" r="9" fill="#A98CFF"/>
+    <circle cx="1092" cy="191" r="9" fill="#62E7D7"/>
+    <rect x="818" y="292" width="235" height="10" rx="5" fill="#B9BBE0" fill-opacity="0.32"/>
+  </g>
+  <g fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif">
+    <text x="86" y="137" font-size="20" font-weight="700" letter-spacing="5" fill="#7EEDE0">RESEARCH PORTFOLIO</text>
+    <text x="82" y="216" font-size="72" font-weight="700">dgs11032</text>
+    <text x="86" y="266" font-size="27" font-weight="400" fill="#CDD2F5">Medical Imaging AI · Deep Learning</text>
+    <text x="86" y="305" font-size="27" font-weight="400" fill="#CDD2F5">Healthcare Cloud</text>
+  </g>
+  <rect x="86" y="337" width="189" height="5" rx="2.5" fill="#67E4D5"/>
+</svg>

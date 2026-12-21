@@ -1,0 +1,32 @@
+<svg width="720" height="300" viewBox="0 0 720 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Healthcare cloud exploration</title>
+  <desc id="desc">A dark blue card with abstract cloud, imaging layers, and connected data points for AWS HealthImaging exploration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="720" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101936"/>
+      <stop offset="1" stop-color="#2A183C"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="95" y1="86" x2="347" y2="231" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7A94A"/>
+      <stop offset="1" stop-color="#B88CFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="300" rx="24" fill="url(#bg)"/>
+  <g opacity="0.18">
+    <circle cx="129" cy="72" r="2" fill="#FFF"/><circle cx="191" cy="46" r="2" fill="#FFF"/><circle cx="272" cy="73" r="2" fill="#FFF"/><circle cx="349" cy="44" r="2" fill="#FFF"/><circle cx="405" cy="97" r="2" fill="#FFF"/>
+    <circle cx="92" cy="246" r="2" fill="#FFF"/><circle cx="275" cy="251" r="2" fill="#FFF"/><circle cx="361" cy="230" r="2" fill="#FFF"/>
+  </g>
+  <g transform="translate(55 46)">
+    <path d="M83 177H262C294 177 320 152 320 120C320 89 297 64 267 61C255 28 222 5 182 5C137 5 98 34 87 75C42 76 6 113 6 159C6 170 10 180 16 189" fill="#0D1833" stroke="url(#cloud)" stroke-width="5" stroke-linecap="round"/>
+    <rect x="75" y="91" width="162" height="105" rx="12" fill="#1A2750" stroke="#8F80DF" stroke-opacity="0.75"/>
+    <path d="M100 119H210M100 144H210M100 169H180" stroke="#E6E4FF" stroke-opacity="0.35" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="275" cy="157" r="18" fill="#F7A94A"/>
+    <path d="M237 144L258 153M232 176L258 165M285 139L295 129" stroke="#BE9BFF" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif">
+    <text x="434" y="95" font-size="15" font-weight="700" letter-spacing="3" fill="#FFBB68">CLOUD STUDY</text>
+    <text x="430" y="145" font-size="29" font-weight="700">HEALTH</text>
+    <text x="430" y="181" font-size="29" font-weight="700">IMAGING</text>
+    <text x="432" y="219" font-size="16" fill="#D8D2EB">AWS sample exploration</text>
+  </g>
+</svg>
