@@ -74,23 +74,6 @@
 
 <sub>프로젝트 이미지는 이해를 돕기 위한 개념도입니다.</sub>
 
-## Activities & Education
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Education & Program</strong></p>
-      <p><strong>Hanyang University</strong><br><sub>컴퓨터소프트웨어학부 재학</sub></p>
-      <p><strong>SKKU × AWS AI Campus</strong><br><sub>바이오헬스케어 AI 과정 · 2026.08 – 2027.01 · 진행 중</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>Community & Certifications</strong></p>
-      <p><strong>ALOHA</strong><br><sub>한양대학교 알고리즘 학회 · 멘티 → 멘토 · 인사부장</sub></p>
-      <p><strong>HUHS</strong><br><sub>Flutter 개발 스터디 참여</sub></p>
-      <p><strong>Certifications</strong><br><sub>데이터분석 준전문가 (ADsP) · SQL 개발자 (SQLD)</sub></p>
-    </td>
-  </tr>
-</table>
 
 ## Tech Stack
 
