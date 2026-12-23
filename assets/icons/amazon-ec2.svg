@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Amazon EC2</title>
+  <desc id="desc">A compact compute instance icon for Amazon EC2.</desc>
+  <style>
+    .main { fill: #df983e; }
+    .soft { fill: #f3c37f; }
+    .line { stroke: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .main { fill: #f2b75d; }
+      .soft { fill: #6b4b25; }
+      .line { stroke: #261b0d; }
+    }
+  </style>
+  <rect class="main" x="11" y="10" width="42" height="44" rx="8"/>
+  <rect class="soft" x="17" y="17" width="30" height="10" rx="3"/>
+  <rect class="soft" x="17" y="34" width="30" height="10" rx="3"/>
+  <path class="line" d="M23 22h18M23 39h18" fill="none" stroke-width="2.4" stroke-linecap="round"/>
+  <circle class="line" cx="20" cy="22" r="1.7" fill="#ffffff"/><circle class="line" cx="20" cy="39" r="1.7" fill="#ffffff"/>
+</svg>

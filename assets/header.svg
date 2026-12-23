@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Yerim Kim technical portfolio header</title>
+  <desc id="desc">A clean header for Yerim Kim, a Computer Software Engineering student interested in algorithms, spatial computing, machine learning, and computer vision.</desc>
+  <style>
+    .surface { fill: #f7fafc; }
+    .border { stroke: #dbe5ee; }
+    .grid { stroke: #cbdbe7; }
+    .ink { fill: #162534; }
+    .muted { fill: #5f7285; }
+    .fine { fill: #7890a5; }
+    .blue { fill: #3d7db8; }
+    .mint { fill: #49a99d; }
+    .lavender { fill: #8574c6; }
+    .wash-blue { fill: #dbeaf7; }
+    .wash-mint { fill: #d9eeef; }
+    .wash-lavender { fill: #e7e2f5; }
+    .blue-line { stroke: #3d7db8; }
+    .mint-line { stroke: #49a99d; }
+    .lavender-line { stroke: #8574c6; }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #111a24; }
+      .border { stroke: #293948; }
+      .grid { stroke: #2a3b4d; }
+      .ink { fill: #edf4fa; }
+      .muted { fill: #a8bac9; }
+      .fine { fill: #7f98ac; }
+      .blue { fill: #77b7ee; }
+      .mint { fill: #79d2c2; }
+      .lavender { fill: #b8a6ef; }
+      .wash-blue { fill: #1c3448; }
+      .wash-mint { fill: #183f40; }
+      .wash-lavender { fill: #332c4b; }
+      .blue-line { stroke: #77b7ee; }
+      .mint-line { stroke: #79d2c2; }
+      .lavender-line { stroke: #b8a6ef; }
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect x="1" y="1" width="1278" height="318" rx="28"/></clipPath>
+    <pattern id="microGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" class="grid" stroke-width="1" opacity=".42"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect class="surface" x="1" y="1" width="1278" height="318" rx="28"/>
+    <rect x="718" y="0" width="562" height="320" fill="url(#microGrid)" opacity=".58"/>
+
+    <circle cx="1112" cy="112" r="126" class="wash-mint" opacity=".62"/>
+    <circle cx="1170" cy="240" r="102" class="wash-lavender" opacity=".74"/>
+    <circle cx="1004" cy="252" r="116" class="wash-blue" opacity=".74"/>
+    <circle cx="1152" cy="110" r="126" fill="none" class="mint-line" stroke-width="1.5" opacity=".38"/>
+    <circle cx="1170" cy="240" r="102" fill="none" class="lavender-line" stroke-width="1.5" opacity=".34"/>
+    <circle cx="1004" cy="252" r="116" fill="none" class="blue-line" stroke-width="1.5" opacity=".34"/>
+
+    <g fill="none" class="grid" stroke-width="1.2" opacity=".78">
+      <path d="M786 242 L1048 139 L1242 205 L978 302 Z"/>
+      <path d="M826 224 L1010 159"/>
+      <path d="M866 208 L1050 143"/>
+      <path d="M906 192 L1090 128"/>
+      <path d="M946 176 L1130 112"/>
+      <path d="M985 160 L1169 96"/>
+      <path d="M840 262 L1034 194"/>
+      <path d="M891 280 L1086 213"/>
+      <path d="M942 297 L1137 231"/>
+    </g>
+
+    <g fill="none" stroke-width="1.5" opacity=".72">
+      <path d="M836 218 C906 150 976 185 1047 139" class="blue-line"/>
+      <path d="M949 176 C1012 220 1099 177 1178 120" class="mint-line"/>
+      <path d="M1008 255 C1068 206 1154 226 1225 170" class="lavender-line"/>
+    </g>
+    <g>
+      <circle cx="836" cy="218" r="7" class="blue"/>
+      <circle cx="949" cy="176" r="7" class="mint"/>
+      <circle cx="1008" cy="255" r="7" class="lavender"/>
+      <circle cx="1047" cy="139" r="6" class="lavender"/>
+      <circle cx="1178" cy="120" r="6" class="blue"/>
+      <circle cx="1225" cy="170" r="6" class="mint"/>
+      <circle cx="1092" cy="210" r="4" class="blue" opacity=".8"/>
+      <circle cx="1131" cy="239" r="4" class="mint" opacity=".8"/>
+      <circle cx="1060" cy="168" r="4" class="lavender" opacity=".8"/>
+    </g>
+
+    <rect x="72" y="70" width="38" height="4" rx="2" class="mint"/>
+    <text x="72" y="126" class="ink" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700" letter-spacing="1.4">YERIM KIM</text>
+    <text x="74" y="162" class="muted" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" letter-spacing="1.5">COMPUTER SOFTWARE ENGINEERING · HANYANG UNIVERSITY</text>
+    <line x1="74" y1="193" x2="610" y2="193" class="border" stroke-width="1.5"/>
+    <text x="74" y="231" class="ink" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600">Algorithms <tspan class="fine">/</tspan> Spatial Computing <tspan class="fine">/</tspan> Machine Learning <tspan class="fine">/</tspan> Computer Vision</text>
+  </g>
+  <rect x="1" y="1" width="1278" height="318" rx="28" fill="none" class="border" stroke-width="2"/>
+</svg>

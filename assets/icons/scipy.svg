@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">SciPy</title>
+  <desc id="desc">A compact scientific-computing icon in SciPy-inspired blue and orange.</desc>
+  <style>
+    .base { fill: #2f6db0; }
+    .ring { fill: #8cb7dc; }
+    .accent { fill: #f39c3d; }
+    .cut { fill: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .base { fill: #77ace0; }
+      .ring { fill: #b7d6f0; }
+      .accent { fill: #f8b968; }
+      .cut { fill: #152129; }
+    }
+  </style>
+  <circle class="base" cx="32" cy="32" r="28"/>
+  <circle class="ring" cx="32" cy="32" r="17" opacity=".92"/>
+  <circle class="cut" cx="32" cy="32" r="10"/>
+  <path class="accent" d="M44 9.3A27.4 27.4 0 0 1 59 32c0 5.2-1.45 10.05-3.97 14.18l-8.14-5.23A17.7 17.7 0 0 0 49 32c0-3.31-.91-6.41-2.49-9.05Z"/>
+  <circle class="accent" cx="48.6" cy="14.9" r="3.3"/>
+</svg>

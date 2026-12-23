@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">SQL</title>
+  <desc id="desc">A compact database icon for SQL.</desc>
+  <style>
+    .main { fill: #3d7fba; }
+    .soft { fill: #9ec9e4; }
+    .line { stroke: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .main { fill: #78b5e8; }
+      .soft { fill: #315b79; }
+      .line { stroke: #14212a; }
+    }
+  </style>
+  <ellipse class="main" cx="32" cy="15" rx="21" ry="9"/>
+  <path class="main" d="M11 15v28c0 5 9.4 9 21 9s21-4 21-9V15c0 5-9.4 9-21 9S11 20 11 15Z"/>
+  <path class="soft" d="M11 29c0 5 9.4 9 21 9s21-4 21-9v8c0 5-9.4 9-21 9s-21-4-21-9Z"/>
+  <ellipse class="line" cx="32" cy="15" rx="14" ry="4.5" fill="none" stroke-width="2.4" opacity=".9"/>
+  <path class="line" d="M20 35c4 2.2 8 3.1 12 3.1s8-.9 12-3.1" fill="none" stroke-width="2.4" stroke-linecap="round" opacity=".9"/>
+</svg>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 18 1140 684" role="img" aria-labelledby="title desc">
+  <title id="title">Adaptive Spatial Query Engine concept illustration</title>
+  <desc id="desc">An original technical illustration of a three-dimensional point cloud, a transparent radius query, and spatial partitioning structures.</desc>
+  <style>
+    .canvas { fill: #f5fafb; }
+    .panel { fill: #ffffff; }
+    .edge { stroke: #b9cfda; }
+    .grid { stroke: #9fbdca; }
+    .ink { fill: #183344; }
+    .muted { fill: #527485; }
+    .blue { fill: #267bb8; }
+    .teal { fill: #259e94; }
+    .aqua { fill: #52cfc5; }
+    .pale-blue { fill: #d9eff5; }
+    .pale-mint { fill: #d8f1eb; }
+    .blue-stroke { stroke: #267bb8; }
+    .teal-stroke { stroke: #259e94; }
+    @media (prefers-color-scheme: dark) {
+      .canvas { fill: #0f1b22; }
+      .panel { fill: #172832; }
+      .edge { stroke: #3b5966; }
+      .grid { stroke: #4d6c78; }
+      .ink { fill: #e6f1f5; }
+      .muted { fill: #b4cbd5; }
+      .blue { fill: #82c7ee; }
+      .teal { fill: #76dfd0; }
+      .aqua { fill: #a4ede3; }
+      .pale-blue { fill: #193f4f; }
+      .pale-mint { fill: #1a4540; }
+      .blue-stroke { stroke: #82c7ee; }
+      .teal-stroke { stroke: #76dfd0; }
+    }
+  </style>
+  <defs>
+    <clipPath id="mainClip"><rect x="64" y="72" width="704" height="576" rx="28"/></clipPath>
+    <clipPath id="cubeClip"><rect x="814" y="72" width="322" height="280" rx="28"/></clipPath>
+  </defs>
+
+  <rect class="canvas" x="30" y="18" width="1140" height="684" rx="34"/>
+  <rect class="panel" x="64" y="72" width="704" height="576" rx="28"/>
+  <rect class="panel" x="814" y="72" width="322" height="280" rx="28"/>
+  <rect class="panel" x="814" y="382" width="322" height="266" rx="28"/>
+
+  <g clip-path="url(#mainClip)">
+    <path d="M92 538 L420 338 L740 454 L412 644 Z" fill="none" class="grid" stroke-width="1.5" opacity=".92"/>
+    <path d="M147 505 L467 305 M202 526 L522 326 M257 548 L577 348 M312 570 L632 370 M367 592 L687 392" class="grid" stroke-width="1.1" opacity=".7"/>
+    <path d="M147 505 L470 619 M202 471 L525 585 M257 438 L580 552 M312 404 L635 518 M367 371 L690 484" class="grid" stroke-width="1.1" opacity=".7"/>
+
+    <path d="M225 519 L225 263" class="blue-stroke" stroke-width="3" stroke-linecap="round"/>
+    <path d="M225 519 L513 616" class="teal-stroke" stroke-width="3" stroke-linecap="round"/>
+    <path d="M225 519 L492 351" class="blue-stroke" stroke-width="3" stroke-linecap="round" opacity=".78"/>
+    <path d="M218 274 L225 258 L232 274 M500 608 L518 618 L501 623 M482 360 L497 348 L487 368" fill="none" class="edge" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g opacity=".96">
+      <circle cx="315" cy="455" r="7" class="blue"/><circle cx="356" cy="418" r="6" class="teal"/>
+      <circle cx="388" cy="470" r="8" class="blue"/><circle cx="438" cy="427" r="6" class="aqua"/>
+      <circle cx="479" cy="463" r="7" class="teal"/><circle cx="525" cy="408" r="5" class="blue"/>
+      <circle cx="566" cy="447" r="8" class="blue"/><circle cx="610" cy="388" r="6" class="teal"/>
+      <circle cx="651" cy="429" r="6" class="aqua"/><circle cx="299" cy="514" r="6" class="teal"/>
+      <circle cx="351" cy="532" r="7" class="blue"/><circle cx="406" cy="505" r="5" class="aqua"/>
+      <circle cx="454" cy="554" r="7" class="teal"/><circle cx="509" cy="519" r="6" class="blue"/>
+      <circle cx="556" cy="546" r="5" class="aqua"/><circle cx="606" cy="506" r="7" class="teal"/>
+      <circle cx="655" cy="538" r="6" class="blue"/><circle cx="383" cy="370" r="5" class="blue"/>
+      <circle cx="434" cy="349" r="6" class="teal"/><circle cx="493" cy="379" r="5" class="aqua"/>
+      <circle cx="552" cy="340" r="6" class="blue"/><circle cx="602" cy="357" r="5" class="teal"/>
+    </g>
+
+    <g transform="translate(478 448)">
+      <circle r="144" fill="#6dd9d1" opacity=".14"/>
+      <ellipse rx="144" ry="56" fill="none" class="teal-stroke" stroke-width="2" opacity=".82"/>
+      <ellipse rx="82" ry="144" fill="none" class="teal-stroke" stroke-width="1.5" opacity=".42"/>
+      <path d="M-144 0 A144 144 0 0 1 144 0" fill="none" class="teal-stroke" stroke-width="2" opacity=".7"/>
+      <path d="M-144 0 A144 144 0 0 0 144 0" fill="none" class="teal-stroke" stroke-width="1.5" opacity=".36"/>
+      <circle r="13" class="teal"/>
+      <circle r="5" fill="#ffffff" opacity=".95"/>
+    </g>
+
+    <g fill="none" class="blue-stroke" stroke-width="2.5" opacity=".88">
+      <path d="M355 463 L390 470 L418 448"/>
+      <path d="M454 554 L479 519 L510 519"/>
+      <path d="M525 408 L567 447 L610 388"/>
+    </g>
+    <g fill="#ffffff" opacity=".96">
+      <circle cx="388" cy="470" r="3.2"/><circle cx="479" cy="463" r="3.2"/><circle cx="454" cy="554" r="3.2"/>
+      <circle cx="509" cy="519" r="3.2"/><circle cx="566" cy="447" r="3.2"/>
+    </g>
+  </g>
+
+  <g clip-path="url(#cubeClip)">
+    <g transform="translate(855 157)" fill="none" class="edge" stroke-width="2">
+      <path d="M32 78 L144 24 L258 77 L145 133 Z"/>
+      <path d="M32 78 L32 177 L145 236 L145 133"/>
+      <path d="M145 133 L258 77 L258 177 L145 236"/>
+      <path d="M88 105 L88 206 M201 105 L201 206 M32 127 L145 184 L258 127"/>
+      <path d="M88 51 L201 105 M88 105 L201 51 M145 24 L145 133"/>
+    </g>
+    <g>
+      <circle cx="943" cy="262" r="9" class="teal"/>
+      <circle cx="1056" cy="207" r="8" class="blue"/>
+      <circle cx="1000" cy="309" r="7" class="aqua"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="850" y="468" width="248" height="10" rx="5" class="pale-blue"/>
+    <rect x="850" y="468" width="146" height="10" rx="5" class="blue" opacity=".86"/>
+    <rect x="850" y="504" width="248" height="10" rx="5" class="pale-mint"/>
+    <rect x="850" y="504" width="196" height="10" rx="5" class="teal" opacity=".86"/>
+    <rect x="850" y="540" width="248" height="10" rx="5" class="pale-blue"/>
+    <rect x="850" y="540" width="103" height="10" rx="5" class="blue" opacity=".55"/>
+    <circle cx="856" cy="592" r="6" class="blue"/><circle cx="884" cy="592" r="6" class="teal"/><circle cx="912" cy="592" r="6" class="aqua"/>
+    <line x1="934" y1="592" x2="1098" y2="592" class="edge" stroke-width="2"/>
+  </g>
+
+  <rect x="31" y="19" width="1138" height="682" rx="33" fill="none" class="edge" stroke-width="2"/>
+</svg>

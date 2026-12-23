@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Amazon S3</title>
+  <desc id="desc">A compact object storage icon for Amazon S3.</desc>
+  <style>
+    .main { fill: #4f9b68; }
+    .soft { fill: #a7d3af; }
+    .line { stroke: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .main { fill: #79c58e; }
+      .soft { fill: #2d5741; }
+      .line { stroke: #14261a; }
+    }
+  </style>
+  <path class="main" d="M32 7 53 19v25L32 57 11 44V19Z"/>
+  <path class="soft" d="M32 7v50L11 44V19ZM53 19 32 31 11 19" opacity=".95"/>
+  <path class="line" d="M21 24 32 30l11-6M21 32l11 6 11-6M21 40l11 6 11-6" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

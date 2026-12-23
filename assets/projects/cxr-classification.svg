@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 18 1140 684" role="img" aria-labelledby="title desc">
+  <title id="title">Chest X-ray Classification concept illustration</title>
+  <desc id="desc">An original icy blue concept illustration of an abstract chest image, feature maps, and a classification interface. It does not show a patient image or clinical prediction.</desc>
+  <style>
+    .canvas { fill: #f5fafc; }
+    .panel { fill: #ffffff; }
+    .screen { fill: #eaf5f8; }
+    .edge { stroke: #b9d6de; }
+    .ink { fill: #173644; }
+    .muted { fill: #526f7c; }
+    .soft { fill: #d6ebf1; }
+    .ice { fill: #93d2e1; }
+    .cyan { fill: #209db9; }
+    .blue { fill: #307bbd; }
+    .teal { fill: #209f99; }
+    .cyan-stroke { stroke: #209db9; }
+    .blue-stroke { stroke: #307bbd; }
+    @media (prefers-color-scheme: dark) {
+      .canvas { fill: #0f1a20; }
+      .panel { fill: #152830; }
+      .screen { fill: #1d3944; }
+      .edge { stroke: #416371; }
+      .ink { fill: #e4f3f6; }
+      .muted { fill: #b0cad2; }
+      .soft { fill: #2b505d; }
+      .ice { fill: #84cbd9; }
+      .cyan { fill: #72dcec; }
+      .blue { fill: #8cc5f2; }
+      .teal { fill: #72ded0; }
+      .cyan-stroke { stroke: #72dcec; }
+      .blue-stroke { stroke: #8cc5f2; }
+    }
+  </style>
+  <defs>
+    <clipPath id="viewerClip"><rect x="64" y="72" width="650" height="576" rx="28"/></clipPath>
+    <clipPath id="thoraxClip"><rect x="154" y="133" width="471" height="455" rx="24"/></clipPath>
+  </defs>
+
+  <rect class="canvas" x="30" y="18" width="1140" height="684" rx="34"/>
+  <rect class="panel" x="64" y="72" width="650" height="576" rx="28"/>
+  <rect class="panel" x="754" y="72" width="382" height="576" rx="28"/>
+
+  <g clip-path="url(#viewerClip)">
+    <rect x="154" y="133" width="471" height="455" rx="24" class="screen"/>
+    <g clip-path="url(#thoraxClip)">
+      <path d="M388 154 C304 155 233 216 224 318 C215 409 260 526 349 558 C372 567 400 567 423 558 C510 526 556 409 547 318 C537 216 468 155 388 154 Z" fill="#d5e5ea" opacity=".97"/>
+      <path d="M381 176 L381 530" fill="none" class="edge" stroke-width="12" stroke-linecap="round"/>
+      <path d="M368 214 C320 195 274 232 266 291 C259 343 279 428 327 474 C346 492 369 486 373 460 Z" fill="#b7d5dd" opacity=".93"/>
+      <path d="M397 214 C446 195 493 232 501 291 C508 343 488 428 440 474 C421 492 398 486 393 460 Z" fill="#b7d5dd" opacity=".93"/>
+      <path d="M275 265 C319 288 340 328 368 354 M270 313 C311 331 340 370 372 394 M271 361 C309 378 340 415 372 437 M495 265 C452 288 431 328 402 354 M501 313 C459 331 431 370 399 394 M500 361 C462 378 431 415 399 437" fill="none" class="edge" stroke-width="5" stroke-linecap="round" opacity=".72"/>
+      <path d="M327 472 C350 432 351 259 329 222 M441 472 C418 432 417 259 439 222" fill="none" class="edge" stroke-width="4" stroke-linecap="round" opacity=".72"/>
+
+      <g opacity=".7">
+        <circle cx="305" cy="310" r="44" class="cyan" opacity=".16"/>
+        <circle cx="305" cy="310" r="28" class="cyan" opacity=".22"/>
+        <circle cx="305" cy="310" r="13" class="cyan" opacity=".36"/>
+        <circle cx="454" cy="374" r="52" class="blue" opacity=".14"/>
+        <circle cx="454" cy="374" r="31" class="blue" opacity=".2"/>
+        <circle cx="454" cy="374" r="14" class="blue" opacity=".34"/>
+        <circle cx="345" cy="431" r="27" class="teal" opacity=".15"/>
+      </g>
+
+      <rect x="272" y="247" width="206" height="209" rx="18" fill="none" class="cyan-stroke" stroke-width="2" stroke-dasharray="7 8" opacity=".9"/>
+      <circle cx="305" cy="310" r="5" fill="#ffffff" opacity=".92"/>
+      <circle cx="454" cy="374" r="5" fill="#ffffff" opacity=".92"/>
+    </g>
+    <rect x="154" y="133" width="471" height="455" rx="24" fill="none" class="edge" stroke-width="2"/>
+    <path d="M115 165 L139 165 M115 165 L115 189 M664 165 L640 165 M664 165 L664 189 M115 555 L139 555 M115 555 L115 531 M664 555 L640 555 M664 555 L664 531" fill="none" class="cyan-stroke" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <rect x="794" y="153" width="302" height="158" rx="16" class="screen"/>
+    <g fill="none" stroke-width="2" opacity=".9">
+      <path d="M823 259 C854 220 882 277 913 240 C944 203 968 253 995 223 C1025 190 1049 231 1071 205" class="blue-stroke"/>
+      <path d="M823 276 C853 242 881 291 913 259 C945 226 968 278 995 246 C1023 215 1047 252 1071 229" class="cyan-stroke" opacity=".72"/>
+    </g>
+    <circle cx="913" cy="240" r="5" class="blue"/><circle cx="995" cy="223" r="5" class="cyan"/><circle cx="1071" cy="205" r="5" class="teal"/>
+
+    <rect x="794" y="339" width="302" height="164" rx="16" class="screen"/>
+    <rect x="818" y="397" width="238" height="11" rx="5.5" class="soft"/>
+    <rect x="818" y="397" width="121" height="11" rx="5.5" class="blue" opacity=".75"/>
+    <rect x="818" y="430" width="238" height="11" rx="5.5" class="soft"/>
+    <rect x="818" y="430" width="179" height="11" rx="5.5" class="cyan" opacity=".82"/>
+    <rect x="818" y="463" width="238" height="11" rx="5.5" class="soft"/>
+    <rect x="818" y="463" width="207" height="11" rx="5.5" class="teal" opacity=".84"/>
+
+    <rect x="794" y="531" width="302" height="66" rx="16" class="screen"/>
+    <circle cx="824" cy="564" r="8" class="blue"/><circle cx="857" cy="564" r="8" class="cyan"/><circle cx="890" cy="564" r="8" class="teal"/>
+    <line x1="916" y1="564" x2="1061" y2="564" class="edge" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <rect x="31" y="19" width="1138" height="682" rx="33" fill="none" class="edge" stroke-width="2"/>
+</svg>

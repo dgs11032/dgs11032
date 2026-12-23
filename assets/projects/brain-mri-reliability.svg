@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 18 1140 684" role="img" aria-labelledby="title desc">
+  <title id="title">Brain MRI Reliability Analysis concept illustration</title>
+  <desc id="desc">An original research-interface illustration with an abstract brain scan, segmentation overlay, uncertainty map, and analysis panels. It is not a clinical image or prediction.</desc>
+  <style>
+    .canvas { fill: #faf9fd; }
+    .panel { fill: #ffffff; }
+    .screen { fill: #f1eff7; }
+    .edge { stroke: #cac0df; }
+    .ink { fill: #2d2940; }
+    .muted { fill: #605978; }
+    .soft { fill: #e5dff1; }
+    .blue { fill: #5079c2; }
+    .lavender { fill: #805dbd; }
+    .violet { fill: #65419f; }
+    .lilac { fill: #bca2db; }
+    .pink { fill: #cc6493; }
+    .blue-stroke { stroke: #5079c2; }
+    .lavender-stroke { stroke: #805dbd; }
+    @media (prefers-color-scheme: dark) {
+      .canvas { fill: #171522; }
+      .panel { fill: #221f31; }
+      .screen { fill: #302c42; }
+      .edge { stroke: #5a516f; }
+      .ink { fill: #f0ecfa; }
+      .muted { fill: #cbc3dd; }
+      .soft { fill: #443d5a; }
+      .blue { fill: #9ab9ef; }
+      .lavender { fill: #c2a4f2; }
+      .violet { fill: #a986df; }
+      .lilac { fill: #dccbf4; }
+      .pink { fill: #f0a0c1; }
+      .blue-stroke { stroke: #9ab9ef; }
+      .lavender-stroke { stroke: #c2a4f2; }
+    }
+  </style>
+  <defs>
+    <clipPath id="scanClip"><rect x="64" y="72" width="650" height="576" rx="28"/></clipPath>
+    <clipPath id="heatClip"><path d="M339 183 C239 180 170 247 178 353 C185 462 257 540 365 547 C470 554 569 483 574 371 C578 260 488 186 390 183 Z"/></clipPath>
+  </defs>
+
+  <rect class="canvas" x="30" y="18" width="1140" height="684" rx="34"/>
+  <rect class="panel" x="64" y="72" width="650" height="576" rx="28"/>
+  <rect class="panel" x="754" y="72" width="382" height="576" rx="28"/>
+
+  <g clip-path="url(#scanClip)">
+    <rect x="94" y="102" width="590" height="516" rx="22" class="screen"/>
+    <path d="M338 183 C239 180 170 247 178 353 C185 462 257 540 365 547 C470 554 569 483 574 371 C578 260 488 186 390 183 Z" class="soft"/>
+    <path d="M338 202 C252 197 193 261 200 348 C207 438 266 514 363 521 C457 527 545 464 549 373 C553 281 473 204 385 202 Z" fill="none" class="edge" stroke-width="13" opacity=".92"/>
+    <path d="M353 217 C300 226 262 263 251 317 C239 372 258 438 306 475 C335 498 375 508 412 494 C454 478 488 442 499 392 C511 338 487 275 443 242 C416 221 385 210 353 217 Z" fill="#d9d4e5" opacity=".86"/>
+    <path d="M370 215 C350 267 350 453 371 506" fill="none" class="edge" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+    <path d="M228 338 C270 300 304 296 341 316 M224 397 C266 423 300 424 337 405 M407 315 C448 292 488 302 522 341 M409 407 C447 431 487 425 519 394" fill="none" class="edge" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+
+    <path d="M434 294 C470 283 503 306 507 344 C510 371 497 399 474 412 C449 426 419 407 414 377 C408 347 413 309 434 294 Z" class="violet" opacity=".83"/>
+    <path d="M446 305 C471 298 491 317 492 344 C493 365 482 384 465 393 C447 402 430 388 427 368 C423 345 429 316 446 305 Z" class="lilac" opacity=".95"/>
+    <path d="M418 296 C454 270 499 285 515 319" fill="none" class="lavender-stroke" stroke-width="4" stroke-linecap="round"/>
+    <path d="M411 373 C434 418 484 430 515 394" fill="none" class="lavender-stroke" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+
+    <g clip-path="url(#heatClip)" opacity=".82">
+      <circle cx="465" cy="340" r="46" class="pink" opacity=".18"/>
+      <circle cx="469" cy="340" r="31" class="pink" opacity=".22"/>
+      <circle cx="473" cy="340" r="17" class="pink" opacity=".32"/>
+      <circle cx="409" cy="277" r="31" class="blue" opacity=".14"/>
+      <circle cx="308" cy="433" r="36" class="blue" opacity=".12"/>
+      <circle cx="328" cy="273" r="20" class="lavender" opacity=".15"/>
+    </g>
+
+    <circle cx="470" cy="341" r="6" fill="#ffffff" opacity=".92"/>
+    <path d="M594 182 L594 538" class="edge" stroke-width="1.5" stroke-dasharray="6 8" opacity=".8"/>
+    <path d="M151 537 L594 537" class="edge" stroke-width="1.5" stroke-dasharray="6 8" opacity=".8"/>
+  </g>
+
+  <g>
+    <rect x="794" y="153" width="302" height="126" rx="16" class="screen"/>
+    <rect x="814" y="175" width="82" height="82" rx="12" fill="#d8d2e6"/>
+    <path d="M842 187 C824 202 826 230 845 244 C867 260 888 239 883 213 C879 194 858 181 842 187 Z" fill="#b9afd0"/>
+    <path d="M858 207 C873 198 887 212 882 228 C877 240 861 243 853 232 C847 222 849 212 858 207 Z" class="violet" opacity=".8"/>
+    <rect x="920" y="179" width="138" height="9" rx="4.5" class="soft"/>
+    <rect x="920" y="205" width="116" height="9" rx="4.5" class="lilac"/>
+    <rect x="920" y="231" width="92" height="9" rx="4.5" class="blue" opacity=".65"/>
+
+    <rect x="794" y="307" width="302" height="130" rx="16" class="screen"/>
+    <g transform="translate(817 361)">
+      <rect width="238" height="11" rx="5.5" class="soft"/>
+      <rect width="168" height="11" rx="5.5" class="lavender" opacity=".82"/>
+      <rect y="30" width="238" height="11" rx="5.5" class="soft"/>
+      <rect y="30" width="201" height="11" rx="5.5" class="blue" opacity=".8"/>
+      <rect y="60" width="238" height="11" rx="5.5" class="soft"/>
+      <rect y="60" width="111" height="11" rx="5.5" class="pink" opacity=".76"/>
+    </g>
+
+    <rect x="794" y="465" width="302" height="132" rx="16" class="screen"/>
+    <path d="M820 558 C847 533 866 562 891 540 C915 519 935 549 958 527 C980 507 1000 525 1030 503" fill="none" class="blue-stroke" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="891" cy="540" r="5" class="lavender"/><circle cx="958" cy="527" r="5" class="violet"/><circle cx="1030" cy="503" r="5" class="pink"/>
+    <line x1="820" y1="571" x2="1060" y2="571" class="edge" stroke-width="2"/>
+  </g>
+
+  <rect x="31" y="19" width="1138" height="682" rx="33" fill="none" class="edge" stroke-width="2"/>
+</svg>

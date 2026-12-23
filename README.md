@@ -1,90 +1,145 @@
-<img width="720" height="420" alt="brain" src="https://github.com/user-attachments/assets/ee5d74e5-8bfb-44d5-b3d0-f918c2d60193" />
-<img width="720" height="420" alt="cxr" src="https://github.com/user-attachments/assets/de266d45-4500-4304-8d92-fc872c7a4bfc" /><img width="720" height="420" alt="spatial" src="https://github.com/user-attachments/assets/8d39e9fd-b2a7-4cd4-ad5e-b72729351739" />
-[README.md](https://github.com/user-attachments/files/36688205/README.md)
+<!-- This README appears on the dgs11032 GitHub profile. -->
 
-<h1 align="center">Hi, I'm Yerim Kim 👋</h1>
-<p align="center"><strong>Spatial Algorithms · Machine Learning · Medical Imaging</strong></p>
-<p align="center"><a href="mailto:dgs11032@gmail.com">dgs11032@gmail.com</a></p>
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Yerim Kim — Computer Software Engineering, Hanyang University. Algorithms, Spatial Computing, Machine Learning, and Computer Vision.">
+</p>
 
-## 👋 About Me
+<p align="center">
+  <a href="mailto:dgs11032@gmail.com">dgs11032@gmail.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dgs11032">github.com/dgs11032</a>
+</p>
 
-한양대학교 컴퓨터소프트웨어학부에서 공부하고 있어요.  
-데이터의 특성이 달라질 때 알고리즘의 속도와 모델의 예측이 어떻게 달라지는지 실험합니다.
+## About
 
-## 🚀 Project Gallery
+한양대학교 컴퓨터소프트웨어학부에 재학 중인 김예림입니다.
+
+알고리즘과 머신러닝에 관심이 있으며, 최근에는 3차원 공간 탐색과 의료영상 분석 프로젝트를 진행하고 있습니다.
+
+## Project Gallery
 
 <table>
-<tr>
-<td width="39%" align="center"><a href="https://github.com/dgs11032/Adaptive-Spatial-Query-Engine"><img width="100%" src="./spatial.svg" alt="3차원 점군에서 반경 안의 점을 찾는 탐색 개념도"></a></td>
-<td width="61%">
-<h3>Adaptive Spatial Query Engine</h3>
-<sub>Spatial algorithms · 팀 프로젝트 담당 모듈 · 2026.12</sub>
-<p>간 CT에서 종양과 혈관 사이의 거리를 구하기 위해 3D 공간 탐색 엔진을 구현했습니다. 합성 점군 실험에서는 작은 반경에서 KD-tree가, 큰 반경에서 공간 해싱이 가장 빨랐습니다.</p>
-<code>Python</code> <code>NumPy</code> <code>SciPy</code>
-<p><a href="https://github.com/dgs11032/Adaptive-Spatial-Query-Engine">Repository ↗</a> · <a href="https://github.com/dgs11032/Adaptive-Spatial-Query-Engine/blob/main/docs/selection.md">실험 분석 ↗</a></p>
-</td>
-</tr>
-<tr>
-<td align="center"><a href="https://github.com/dgs11032/Brain-MRI-Reliability-Analysis"><img width="100%" src="./brain.svg" alt="뇌 MRI에서 종양 영역을 표시하는 분할 개념도"></a></td>
-<td>
-<h3>Brain MRI Reliability Analysis</h3>
-<sub>Model reliability · 2026.11–12</sub>
-<p>뇌종양 분할 모델 7개를 비교하고, 예측이 불확실한 영역과 실제 오류가 겹치는지 살펴봤습니다. 종양 마스크와 불확실성 지도를 함께 볼 수 있는 분석 도구를 만들었습니다.</p>
-<code>PyTorch</code> <code>FastAPI</code> <code>React</code>
-<p><a href="https://github.com/dgs11032/Brain-MRI-Reliability-Analysis">Repository ↗</a> · <a href="https://github.com/dgs11032/Brain-MRI-Reliability-Analysis#reliability">신뢰성 분석 ↗</a></p>
-</td>
-</tr>
-<tr>
-<td align="center"><a href="https://github.com/dgs11032/CXR-Classification"><img width="100%" src="./cxr.svg" alt="흉부 X-ray 분류 프로젝트 일러스트"></a></td>
-<td>
-<h3>Chest X-ray Classification</h3>
-<sub>Computer vision · 2026.10</sub>
-<p>흉부 X-ray를 세 범주로 분류하는 실험에서 모델 구조와 학습 전략을 비교했습니다. RAD-DINO를 미세 조정한 모델은 검증 데이터에서 <strong>Macro-F1 0.8428</strong>을 기록했습니다.</p>
-<code>Python</code> <code>PyTorch</code> <code>RAD-DINO</code>
-<p><a href="https://github.com/dgs11032/CXR-Classification">Repository ↗</a></p>
-</td>
-</tr>
+  <tr>
+    <td width="42%" align="center" valign="middle">
+      <a href="https://github.com/dgs11032/Adaptive-Spatial-Query-Engine">
+        <img src="assets/projects/adaptive-spatial-query-engine.svg" width="100%" alt="3차원 점군, 반경 탐색 구, 공간 분할 구조를 표현한 Adaptive Spatial Query Engine 개념 일러스트">
+      </a>
+    </td>
+    <td width="58%" valign="top">
+      <h3><a href="https://github.com/dgs11032/Adaptive-Spatial-Query-Engine">Adaptive Spatial Query Engine</a></h3>
+      <p><sub>Spatial Algorithms / Computational Geometry · 2026.12</sub></p>
+      <p>간 CT 영상의 종양과 혈관 사이 거리를 분석하기 위한 3차원 공간 탐색 엔진을 개발했습니다.</p>
+      <p><strong>KD-Tree, Spatial Hashing, Octree</strong>를 직접 구현하고, 질의 특성에 따른 인덱스 선택 전략과 반복 질의 최적화를 설계했습니다.</p>
+      <p><sub><strong>169개 자동화 테스트 통과</strong> · 합성 데이터 기반 성능 비교</sub></p>
+      <p><code>Python</code> <code>NumPy</code> <code>SciPy</code> <code>pytest</code></p>
+      <p><a href="https://github.com/dgs11032/Adaptive-Spatial-Query-Engine"><strong>저장소 보기 →</strong></a></p>
+    </td>
+  </tr>
 </table>
 
-<sub>썸네일은 프로젝트 주제를 표현한 일러스트입니다. 클릭하면 각 저장소로 이동합니다.</sub>
+<br>
 
-## 💡 Activities
+<table>
+  <tr>
+    <td width="42%" align="center" valign="middle">
+      <a href="https://github.com/dgs11032/Brain-MRI-Reliability-Analysis">
+        <img src="assets/projects/brain-mri-reliability.svg" width="100%" alt="추상화된 뇌 스캔, 분할 오버레이, 불확실성 지도와 분석 인터페이스를 표현한 Brain MRI Reliability Analysis 개념 일러스트">
+      </a>
+    </td>
+    <td width="58%" valign="top">
+      <h3><a href="https://github.com/dgs11032/Brain-MRI-Reliability-Analysis">Brain MRI Reliability Analysis</a></h3>
+      <p><sub>Medical Imaging AI / Computer Vision · 2026.11–12</sub></p>
+      <p>뇌종양 분할 모델의 예측 신뢰도와 불확실성을 분석하고, 예측 결과를 시각적으로 비교할 수 있는 웹 플랫폼을 구현했습니다.</p>
+      <p>7개 분할 모델과 5개 분류 모델을 비교하고, 다양한 영상 교란 조건에서 6,960건의 강건성 평가를 수행했습니다.</p>
+      <p><sub><strong>Test Mean Dice 0.8585</strong></sub></p>
+      <p><code>PyTorch</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code></p>
+      <p><a href="https://github.com/dgs11032/Brain-MRI-Reliability-Analysis"><strong>저장소 보기 →</strong></a></p>
+    </td>
+  </tr>
+</table>
 
-**🎓 Education & Community**
+<br>
 
-- **SKKU × AWS AI Campus** · 바이오헬스케어 AI 과정
-- **ALOHA** · 한양대학교 알고리즘 학회 멘티 → 멘토 · 인사부장
-- **HUHS** · Flutter 개발 스터디
+<table>
+  <tr>
+    <td width="42%" align="center" valign="middle">
+      <a href="https://github.com/dgs11032/CXR-Classification">
+        <img src="assets/projects/cxr-classification.svg" width="100%" alt="추상화된 흉부 영상, 특징 지도, 모델 비교 화면을 표현한 Chest X-ray Classification 개념 일러스트">
+      </a>
+    </td>
+    <td width="58%" valign="top">
+      <h3><a href="https://github.com/dgs11032/CXR-Classification">Chest X-ray Classification</a></h3>
+      <p><sub>Deep Learning / Image Classification · 2026.10</sub></p>
+      <p>흉부 X-ray 영상의 3종 분류를 위해 모델 구조, 손실 함수, 학습 전략 및 특징 표현 방식에 따른 성능을 비교했습니다.</p>
+      <p>검증 성능을 기준으로 <strong>RAD-DINO</strong> 미세 조정 모델을 선정하고 분류 오류를 분석했습니다.</p>
+      <p><sub><strong>Validation Macro-F1 0.8428</strong></sub></p>
+      <p><code>Python</code> <code>PyTorch</code> <code>RAD-DINO</code> <code>Computer Vision</code></p>
+      <p><a href="https://github.com/dgs11032/CXR-Classification"><strong>저장소 보기 →</strong></a></p>
+    </td>
+  </tr>
+</table>
 
-**📜 Certifications**
+<sub>프로젝트 이미지는 이해를 돕기 위한 개념도입니다.</sub>
 
-데이터분석 준전문가 (ADsP)　·　SQL 개발자 (SQLD)
+## Activities & Education
 
-## 🛠️ Tech Stack
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Education & Program</strong></p>
+      <p><strong>Hanyang University</strong><br><sub>컴퓨터소프트웨어학부 재학</sub></p>
+      <p><strong>SKKU × AWS AI Campus</strong><br><sub>바이오헬스케어 AI 과정 · 2026.08 – 2027.01 · 진행 중</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Community & Certifications</strong></p>
+      <p><strong>ALOHA</strong><br><sub>한양대학교 알고리즘 학회 · 멘티 → 멘토 · 인사부장</sub></p>
+      <p><strong>HUHS</strong><br><sub>Flutter 개발 스터디 참여</sub></p>
+      <p><strong>Certifications</strong><br><sub>데이터분석 준전문가 (ADsP) · SQL 개발자 (SQLD)</sub></p>
+    </td>
+  </tr>
+</table>
 
-**Languages**
+## Tech Stack
 
-<p>
-  <img height="37" width="37" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python">&nbsp;&nbsp;
-  <img height="37" width="37" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="typescript">
-</p>
-
-**AI & Data**
-
-<p>
-  <img height="37" width="37" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="pytorch">&nbsp;&nbsp;
-  <img height="37" width="37" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy">&nbsp;&nbsp;
-  <img height="37" width="37" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas">&nbsp;&nbsp;
-  <img height="37" width="37" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="scikitlearn">
-</p>
-
-**Web & Tools**
-
-<p>
-  <img height="37" width="37" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="fastapi">&nbsp;&nbsp;
-  <img height="37" width="37" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react">&nbsp;&nbsp;
-  <img height="37" width="37" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git">&nbsp;&nbsp;
-  <img height="37" width="37" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" alt="pytest">
-</p>
-
-**Cloud**　AWS SageMaker · S3 · EC2
+<table>
+  <tr>
+    <td width="23%" valign="top"><strong>Languages</strong></td>
+    <td valign="top">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" height="28" alt="">&nbsp;<sub>Python</sub>&nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/sql.svg" height="28" alt="">&nbsp;<sub>SQL</sub>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" height="28" alt="">&nbsp;<sub>TypeScript</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>AI & Data Science</strong></td>
+    <td valign="top">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pytorch/pytorch-original.svg" height="28" alt="">&nbsp;<sub>PyTorch</sub>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" height="28" alt="">&nbsp;<sub>NumPy</sub>&nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/scipy.svg" height="28" alt="">&nbsp;<sub>SciPy</sub>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" height="28" alt="">&nbsp;<sub>Pandas</sub>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" height="28" alt="">&nbsp;<sub>Scikit-learn</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Application Development</strong></td>
+    <td valign="top">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/fastapi/fastapi-original.svg" height="28" alt="">&nbsp;<sub>FastAPI</sub>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" height="28" alt="">&nbsp;<sub>React</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Cloud</strong></td>
+    <td valign="top">
+      <img src="assets/icons/aws.svg" height="28" alt="">&nbsp;<sub>AWS</sub>&nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/amazon-s3.svg" height="28" alt="">&nbsp;<sub>Amazon S3</sub>&nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/amazon-sagemaker.svg" height="28" alt="">&nbsp;<sub>Amazon SageMaker</sub>&nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/amazon-ec2.svg" height="28" alt="">&nbsp;<sub>EC2</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Development Tools</strong></td>
+    <td valign="top">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" height="28" alt="">&nbsp;<sub>Git</sub>&nbsp;&nbsp;&nbsp;
+      <img src="assets/icons/github.svg" height="28" alt="">&nbsp;<sub>GitHub</sub>&nbsp;&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pytest/pytest-original.svg" height="28" alt="">&nbsp;<sub>pytest</sub>
+    </td>
+  </tr>
+</table>
