@@ -8,11 +8,6 @@
   <a href="mailto:dgs11032@gmail.com">dgs11032@gmail.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/dgs11032">github.com/dgs11032</a>
 </p>
 
-## About
-
-한양대학교 컴퓨터소프트웨어학부에 재학 중인 김예림입니다.
-
-알고리즘과 머신러닝에 관심이 있으며, 최근에는 3차원 공간 탐색과 의료영상 분석 프로젝트를 진행하고 있습니다.
 
 ## Project Gallery
 
